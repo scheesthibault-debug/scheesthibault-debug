@@ -50,14 +50,15 @@
   <tspan x="435" y="198" class="cc">. </tspan><tspan class="key">Languages.Real:</tspan><tspan class="cc"> ............................ </tspan><tspan class="val">French, English</tspan>
   <tspan x="435" y="234" class="cc">. </tspan><tspan class="key">Backend.Infra:</tspan><tspan class="cc"> ............ </tspan><tspan class="val">PocketBase, Docker, Nginx, Linux</tspan>
   <tspan x="435" y="254" class="cc">. </tspan><tspan class="key">Integrations:</tspan><tspan class="cc"> ......... </tspan><tspan class="val">QuickBooks OAuth, Gemini OCR, Resend</tspan>
-  <tspan x="435" y="290" fill="#c9d1d9" font-weight="bold">Contact ----------------------------------------------------</tspan>
-  <tspan x="435" y="310" class="cc">. </tspan><tspan class="key">GitHub:</tspan><tspan class="cc"> .................... </tspan><tspan class="val">github.com/scheesthibault-debug</tspan>
-  <tspan x="435" y="330" class="cc">. </tspan><tspan class="key">Project:</tspan><tspan class="cc"> .. </tspan><tspan class="val">JobsitePro,dashboard-homelab (Construction SaaS)</tspan>
-  <tspan x="435" y="350" class="cc">. </tspan><tspan class="key">Location:</tspan><tspan class="cc"> ............................. </tspan><tspan class="val">Canada / Nova scotia</tspan>
-  <tspan x="435" y="370" class="cc">. </tspan><tspan class="key">Status:</tspan><tspan class="cc"> ............................ </tspan><tspan class="val">Open to Developer Roles</tspan>
-  <tspan x="435" y="406" fill="#c9d1d9" font-weight="bold">Featured Stack ---------------------------------------------</tspan>
-  <tspan x="435 " y="426" class="cc">. </tspan><tspan class="key">Repo:</tspan><tspan class="cc"> ...................... </tspan><tspan class="val">scheesthibault-debug/jobsitepro</tspan>
-  <tspan x="435" y="446" class="cc">. </tspan><tspan class="key">Focus:</tspan><tspan class="cc"> ...................... </tspan><tspan class="val">End-to-end SaaS, GPS, OCR, CRM</tspan>
-  <tspan x="435" y="466" class="cc">. </tspan><tspan class="key">License:</tspan><tspan class="cc"> ............................ </tspan><tspan class="val">MIT · Public Portfolio</tspan>
+  <tspan x="435" y="290" fill="#c9d1d9" font-weight="bold">Contact -----------------------------------------------</tspan>
+  <tspan x="435" y="310" class="cc">. </tspan><tspan class="key">GitHub:</tspan><tspan class="cc"> ............... </tspan><tspan class="val">github.com/scheesthibault-debug</tspan>
+  <tspan x="435" y="330" class="cc">. </tspan><tspan class="key">Portfolio:</tspan><tspan class="cc"> ................. </tspan><tspan class="val">portfolio.autocore-tech.com</tspan>
+  <tspan x="435" y="350" class="cc">. </tspan><tspan class="key">Location:</tspan><tspan class="cc"> ......................... </tspan><tspan class="val">Canada / Nova Scotia</tspan>
+  <tspan x="435" y="370" class="cc">. </tspan><tspan class="key">Status:</tspan><tspan class="cc"> ........................ </tspan><tspan class="val">Open to Developer Roles</tspan>
+  <tspan x="435" y="406" fill="#c9d1d9" font-weight="bold">Projects ----------------------------------------------</tspan>
+  <tspan x="435" y="426" class="cc">. </tspan><tspan class="key">SaaS:</tspan><tspan class="cc"> .............. </tspan><tspan class="val">JobsitePro (Construction CRM / OCR)</tspan>
+  <tspan x="435" y="446" class="cc">. </tspan><tspan class="key">Mobile:</tspan><tspan class="cc"> .............. </tspan><tspan class="val">MIJOTE (Android / React Native)</tspan>
+  <tspan x="435" y="466" class="cc">. </tspan><tspan class="key">Web:</tspan><tspan class="cc"> .................. </tspan><tspan class="val">TS Solution Tech Acadie (Studio)</tspan>
+  <tspan x="435" y="486" class="cc">. </tspan><tspan class="key">Homelab:</tspan><tspan class="cc"> ......... </tspan><tspan class="val">Proxmox, Docker, OPNsense, Local AI</tspan>
 </text>
 </svg>
